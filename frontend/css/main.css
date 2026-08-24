@@ -1,0 +1,73 @@
+@import url("layout.css");
+@import url("header.css");
+@import url("chat.css");
+@import url("composer.css");
+
+
+:root {
+
+    --bg-primary: #f5f5f3;
+    --bg-surface: #ffffff;
+
+    --text-primary: #1f1f1d;
+    --text-secondary: #6f6f6a;
+    --text-muted: #999994;
+
+    --border-light: #e4e4df;
+    --border-medium: #d5d5cf;
+
+    --accent: #20201e;
+
+    --status-ready: #4f7a57;
+
+    --font-main:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+
+html,
+body {
+
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+    height: 100%;
+
+}
+
+
+body {
+
+    font-family: var(--font-main);
+
+    background: var(--bg-primary);
+
+    color: var(--text-primary);
+
+}
+
+
+button,
+textarea {
+
+    font: inherit;
+
+}
+
+
+button {
+
+    cursor: pointer;
+
+}

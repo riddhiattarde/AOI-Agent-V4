@@ -1,0 +1,470 @@
+.chat-area {
+
+    background: var(--bg-primary);
+
+}
+
+
+.chat-content {
+
+    width: min(920px, 100%);
+
+    margin: 0 auto;
+
+    padding: 40px 32px 56px;
+
+}
+
+
+.message {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 32px;
+
+}
+
+
+.message-label {
+
+    margin-bottom: 8px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+
+    color: var(--text-muted);
+
+}
+
+
+.message-card {
+
+    width: fit-content;
+
+    max-width: 760px;
+
+    padding: 18px 20px;
+
+    background: var(--bg-surface);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 10px;
+
+}
+
+
+.message-card p {
+
+    margin: 0;
+
+    font-size: 15px;
+
+    line-height: 1.65;
+
+}
+
+
+.message-card p + p {
+
+    margin-top: 12px;
+
+}
+
+
+/* =========================================================
+   ANSWER CONTENT (tables / OCR blocks / paragraphs)
+========================================================= */
+
+.answer-content > * + * {
+
+    margin-top: 12px;
+
+}
+
+
+.answer-table-wrapper {
+
+    overflow-x: auto;
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 8px;
+
+}
+
+
+.answer-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    font-size: 13.5px;
+
+}
+
+
+.answer-table th,
+.answer-table td {
+
+    padding: 8px 12px;
+
+    text-align: left;
+
+    border-bottom: 1px solid var(--border-light);
+
+    white-space: nowrap;
+
+}
+
+
+.answer-table thead th {
+
+    background: var(--bg-primary);
+
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+    border-bottom: 1px solid var(--border-medium);
+
+}
+
+
+.answer-table tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+.answer-table tbody tr:nth-child(even) {
+
+    background: rgba(0, 0, 0, 0.02);
+
+}
+
+
+.answer-ocr-block {
+
+    padding: 12px 14px;
+
+    background: var(--bg-primary);
+
+    border: 1px solid var(--border-light);
+
+    border-radius: 8px;
+
+}
+
+
+.answer-ocr-label {
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.06em;
+
+    text-transform: uppercase;
+
+    color: var(--text-muted);
+
+    margin-bottom: 8px;
+
+}
+
+
+.answer-ocr-list {
+
+    margin: 0;
+
+    padding-left: 18px;
+
+    font-size: 13.5px;
+
+    line-height: 1.55;
+
+    color: var(--text-secondary);
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.answer-ocr-list li + li {
+
+    margin-top: 6px;
+
+}
+
+
+.answer-ocr-item-label {
+
+    font-weight: 600;
+
+    color: var(--text-primary);
+
+}
+
+
+.answer-ocr-image {
+
+    display: block;
+
+    max-width: 100%;
+
+    max-height: 220px;
+
+    border-radius: 6px;
+
+    border: 1px solid var(--border-light);
+
+    margin-bottom: 6px;
+
+    object-fit: contain;
+
+    background: var(--bg-surface);
+
+    cursor: zoom-in;
+
+}
+
+
+/* =========================================================
+   FULL CONTEXT TOGGLE
+========================================================= */
+
+.show-full-toggle {
+
+    display: inline-block;
+
+    margin-top: 10px;
+
+    padding: 0;
+
+    border: none;
+
+    background: none;
+
+    color: var(--text-secondary);
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-decoration: underline;
+
+    cursor: pointer;
+
+}
+
+
+.show-full-toggle:hover {
+
+    color: var(--text-primary);
+
+}
+
+
+.answer-full-content {
+
+    margin-top: 12px;
+
+    padding-top: 12px;
+
+    border-top: 1px dashed var(--border-light);
+
+}
+
+
+/* =========================================================
+   USER MESSAGE
+========================================================= */
+
+.user-message {
+
+    align-items: flex-end;
+
+}
+
+
+.user-message .message-label {
+
+    text-align: right;
+
+}
+
+
+.user-message .message-card {
+
+    background: #ecece8;
+
+}
+
+
+/* =========================================================
+   AOI AGENT MESSAGE
+========================================================= */
+
+.assistant-message {
+
+    align-items: flex-start;
+
+}
+
+
+/* =========================================================
+   ANSWER DETAILS
+========================================================= */
+
+.answer-meta {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin-top: 16px;
+
+    padding-top: 14px;
+
+    border-top: 1px solid var(--border-light);
+
+    font-size: 12px;
+
+    color: var(--text-secondary);
+
+}
+
+
+.confidence {
+
+    display: flex;
+
+    gap: 6px;
+
+    align-items: center;
+
+}
+
+
+.sources {
+
+    margin-top: 14px;
+
+}
+
+
+.source-item {
+
+    padding: 10px 0;
+
+    border-top: 1px solid var(--border-light);
+
+    font-size: 12px;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* =========================================================
+   LOADING STATE
+========================================================= */
+
+.thinking-message .message-card {
+
+    color: var(--text-secondary);
+
+}
+
+
+.typing-indicator {
+
+    display: flex;
+
+    gap: 5px;
+
+}
+
+
+.typing-dot {
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: var(--text-muted);
+
+    animation: typing 1.2s infinite;
+
+}
+
+
+.typing-dot:nth-child(2) {
+
+    animation-delay: 0.15s;
+
+}
+
+
+.typing-dot:nth-child(3) {
+
+    animation-delay: 0.3s;
+
+}
+
+
+@keyframes typing {
+
+    0%,
+    60%,
+    100% {
+
+        opacity: 0.3;
+
+    }
+
+    30% {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+    .chat-content {
+
+        padding:
+            28px
+            20px
+            40px;
+
+    }
+
+
+    .message-card {
+
+        max-width: 92%;
+
+    }
+
+}
